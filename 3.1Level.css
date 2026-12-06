@@ -1,0 +1,28 @@
+ body{
+     background-image: url("Nature.jpg");
+    background-size: cover;
+ }
+ 
+ 
+ 
+ #position{
+    height: 100px;
+    width: 100px;
+    border-radius: 7px;
+    background-color: red;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* background-image: url("Nature.jpg");
+    background-size: cover; */
+
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    
+}
+p{
+    color: blue;
+}

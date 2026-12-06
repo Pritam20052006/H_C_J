@@ -2,7 +2,14 @@
 
 
 h1{
+    border: solid 2px yellowgreen;  
+    width: 400px;
+    border-radius: 30%;
+    background-color: aqua;
     color:rgb(76, 0, 255);
+    text-align: center;
+    margin: left 400px;
+    /* padding: 10px; */
 }
 table,tr,td,th{
     border: 2px solid blue;
@@ -34,4 +41,12 @@ form{
 }
 input{
     height: 20px;
+}
+#im{
+    height: 400px;
+    width: 400px;
+    margin: 100px;
+    padding: 10px;
+    border: solid 3px brown;
+    border-radius: 20%;
 }
